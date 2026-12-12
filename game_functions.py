@@ -8,7 +8,6 @@ from chalk import Chalk
 from settings import DIFFICULTY_PROFILES
 from target import NumberTarget
 
-
 def create_chalk_dust(ai_settings) -> list:
     """Create subtle floating chalk dust particles for fallback background."""
     nodes = []
