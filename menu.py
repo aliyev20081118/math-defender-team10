@@ -4,7 +4,6 @@ from chalk_holder import HOLDER_CATALOG
 import pygame
 from settings import DIFFICULTY_PROFILES
 
-
 class GameMenu:
     """Manage the Math Board Defender main menu interface."""
 
