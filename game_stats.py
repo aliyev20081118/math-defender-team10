@@ -8,7 +8,6 @@ from settings import BASE_DIR, DIFFICULTY_PROFILES
 SAVE_FILE = os.path.join(BASE_DIR, "save_data.json")
 DIFFICULTY_ORDER = ["easy", "medium", "hard"]
 
-
 class GameStats:
     """Track game statistics, save data, difficulty mode, and math question queues."""
 
