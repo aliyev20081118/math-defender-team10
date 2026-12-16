@@ -14,7 +14,7 @@
 | **2** | **Elchin Abdurahimov** | Gameplay & Collision Engineer | `game_functions.py` | `docs/scenario_document.md` (Section II: Player Guide) |
 | **3** | **Ismat Qurbanov** | Player & Projectile Physics Developer | `chalk_holder.py`, `chalk.py` | `assets/` (chalk/holder sprites, digits, custom audio) |
 | **4** | **Umid Aliyev** | Math Engine & Scenario Designer | `game_stats.py`, `save_data.json`, `menu.py` | `docs/scenario_document.md` (Sections I & III: Scenario & Bloom) |
-| **5** | **Safar Qarayev** | UI/HUD & QA Test Engineer | `scoreboard.py`, `target.py` | `tests/test_math_defender.py`, `docs/chapter11_summary.md` |
+| **5** | **Safar Garayev** | UI/HUD & QA Test Engineer | `scoreboard.py`, `target.py` | `tests/test_math_defender.py`, `docs/chapter11_summary.md` |
 
 ---
 
@@ -35,7 +35,7 @@
 
 | Milestone | Target Date | Responsible | Hours / Member | Deliverable |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Core Architecture & Physics** | Dec 12, 2026 | Ibrahim Aliyev & [Member 3 Name] | 5 hrs | 60 FPS loop, sprite cleaner, audio synthesis, chalk/holder physics |
-| **2. Gameplay, Math Engine & HUD** | Dec 15, 2026 | Ceminay, [Member 4 Name] & [Member 5 Name] | 6 hrs | Collisions, Easy/Medium/Hard generator, JSON save, HUD scoreboard |
-| **3. Scenario & Chapter 11 Docs** | Dec 17, 2026 | Ceminay, [Member 4 Name] & [Member 5 Name] | 5 hrs | `docs/scenario_document.md`, `docs/chapter11_summary.md`, `unittest` suite |
+| **1. Core Architecture & Physics** | Dec 12, 2026 | Ibrahim Aliyev & Ismat Qurbanov | 5 hrs | 60 FPS loop, sprite cleaner, audio synthesis, chalk/holder physics |
+| **2. Gameplay, Math Engine & HUD** | Dec 15, 2026 | Elchin Abdurahimov, Umid Aliyev & Safar Garayev | 6 hrs | Collisions, Easy/Medium/Hard generator, JSON save, HUD scoreboard |
+| **3. Scenario & Chapter 11 Docs** | Dec 17, 2026 | Elchin Abdurahimov, Umid Aliyev & Safar Garayev | 5 hrs | `docs/scenario_document.md`, `docs/chapter11_summary.md`, `unittest` suite |
 | **4. Final Integration & QA Audit** | Dec 19, 2026 | Whole Team (Lead: Ibrahim Aliyev) | 3 hrs | PR merges to `main`, `python -m unittest` passing, final Trello check |
